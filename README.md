@@ -55,13 +55,12 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3 align="center">👾 ✦ FormPilot</h3>
-      <p align="center"><b>01 / AI AGENT &amp; BROWSER OPS</b></p>
-      <p>An autonomous examination &amp; public-form operations agent ("AI Cyber Bhaiya"). Streams a real Chromium session over CDP to a React cockpit, scans form semantics with drift-aware recipes, pauses at CAPTCHA/OTP/upload checkpoints, and enforces a hard pre-payment safety stop.</p>
-      <p><b>Tech Stack:</b> <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>Playwright</code> <code>TinyFish</code></p>
+      <h3 align="center">👁️ ✦ Drishti</h3>
+      <p align="center"><b>01 / EDGE COMPUTER VISION</b></p>
+      <p>An Edge-AI driver safety &amp; ADAS drowsiness-detection system built for real-time hardware telemetry. Combines live OpenCV/MediaPipe facial landmark tracking with serial hardware alerts and a synchronized Flask monitoring dashboard.</p>
+      <p><b>Tech Stack:</b> <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>Flask</code> <code>Serial IO</code></p>
       <p align="center">
-        <a href="https://formpilot-assistant.vercel.app/" target="_blank"><b>Live Cockpit ↗</b></a> &nbsp;|&nbsp;
-        <a href="https://github.com/Nishant-learns/formpilot"><b>Source Code ➜</b></a>
+        <a href="https://github.com/Nishant-learns/drishti"><b>Source Code ➜</b></a>
       </p>
     </td>
     <td width="33%" valign="top">

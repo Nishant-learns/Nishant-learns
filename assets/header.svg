@@ -32,13 +32,13 @@
 
   <!-- meta labels -->
   <text x="16" y="17" class="meta">&#9666; main</text>
-  <text x="852" y="17" class="meta" text-anchor="end">HEAD &#8594; production/formpilot-beuvault</text>
+  <text x="852" y="17" class="meta" text-anchor="end">HEAD &#8594; production/drishti-beuvault</text>
   <text x="852" y="191" class="meta" text-anchor="end">v3.8.4</text>
 
   <!-- left text block -->
   <text x="40" y="86" class="name">Nishant</text>
   <text x="41" y="112" class="sub">FULL-STACK SYSTEMS &amp; AUTONOMOUS AI</text>
-  <text x="41" y="140" class="mono">FormPilot &#183; BEUVAULT Launch &#183; BEUVAULT Predict &#183; Python &#183; Next.js &#183; React 19</text>
+  <text x="41" y="140" class="mono">Drishti &#183; BEUVAULT Launch &#183; BEUVAULT Predict &#183; Python &#183; Next.js &#183; React 19</text>
 
   <!-- ============ right: autonomous agent & data routing graph ============ -->
   <!-- weighted edges -->
